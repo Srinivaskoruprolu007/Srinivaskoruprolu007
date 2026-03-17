@@ -8,7 +8,6 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=srinivaskoruprolu007&style=flat-square&color=blueviolet)
 
-<img src="https://github.com/srinivaskoruprolu007/srinivaskoruprolu007/blob/main/assets/rocket.gif?raw=true" width="60" alt="Rocket animation"/>
 
 </div>
 
